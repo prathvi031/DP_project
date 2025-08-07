@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - NWTU Referee Platform</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/dashboard.css">
+    <link rel="stylesheet" href="css/logo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="user-profile">
+                <img src="NWTU_Logo.png" alt="NWTU Referee Platform Logo" class="dashboard-logo">
+                <h3>Welcome, <span id="userName">John Doe</span></h3>
+                <p>Referee ID: <span id="refereeID">123456</span></p>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="#events" class="active"><i class="fas fa-calendar-alt"></i> Events</a>
+                <a href="#profile"><i class="fas fa-user"></i> Profile</a>
+                <a href="#license"><i class="fas fa-qrcode"></i> QR License</a>
+                <a href="#settings"><i class="fas fa-cog"></i> Settings</a>
+                <a href="login.html" class="logout"><i class="fas fa-sign-out-alt"></i> Logout</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <div class="dashboard-header">
+                <h2>Dashboard</h2>
+                <div class="quick-actions">
+                    <button class="action-btn primary"><i class="fas fa-plus"></i> Register for Event</button>
+                    <button class="action-btn secondary"><i class="fas fa-download"></i> Download License</button>
+                </div>
+            </div>
+
+            <section class="events-section">
+                <h3>Upcoming Events</h3>
+                <div class="events-grid">
+                    <div class="event-card">
+                        <div class="event-header">
+                            <h4>National Championship</h4>
+                            <span class="status active">Active</span>
+                        </div>
+                        <p class="event-date">Oct 15, 2025</p>
+                        <p class="event-location">National Stadium</p>
+                        <div class="event-actions">
+                            <button class="btn register-btn">Register</button>
+                            <button class="btn unregister-btn">Unregister</button>
+                        </div>
+                    </div>
+                    <!-- More event cards will be dynamically added -->
+                </div>
+            </section>
+
+            <section class="license-section">
+                <h3>License Status</h3>
+                <div class="license-info">
+                    <div class="license-status">
+                        <i class="fas fa-check-circle"></i>
+                        <span>Active</span>
+                    </div>
+                    <div class="license-details">
+                        <p>License Number: <span id="licenseNumber">R123456</span></p>
+                        <p>Expiry Date: <span id="expiryDate">Dec 31, 2025</span></p>
+                    </div>
+                    <button class="download-qr-btn"><i class="fas fa-download"></i> Download QR Code</button>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="js/dashboard.js"></script>
+</body>
+</html>
